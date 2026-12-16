@@ -1,7 +1,7 @@
 # Preliminary Analysis: Spatial & Economic Profile of Japanese National University Campuses
 
 **Dataset:** `campuses.csv`\
-**Retrieval Date:** `2026-11-09`\
+**Retrieval Date:** `2026-12-09`\
 **Scope:** 195 Campuses | 85 National Universities | 47 Prefectures
 
 ---
